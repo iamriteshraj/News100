@@ -2,7 +2,7 @@ package com.example.news.utils
 
 object ConstantData {
     var country: String = "in"
-    var apiKey: String = "d6e4da5072ba4d1e999695e83bcb2696"
+    var apiKey: String = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
     val baseURL = "https://newsapi.org/v2/"
 
 
